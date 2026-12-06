@@ -1,0 +1,261 @@
+product_id,product_name,category,seller_id,unit_price,stock_qty
+P0001,Eco Headphones 1,Beauty,S0008,7285.63,191
+P0002,Classic T-Shirt 2,Sports,S0012,2878.87,116
+P0003,Smart Mixer 3,Sports,S0025,8372.79,223
+P0004,Premium Kurti 4,Grocery,S0038,983.92,97
+P0005,Eco Headphones 5,Home & Kitchen,S0023,8948.28,201
+P0006,Eco T-Shirt 6,Beauty,S0030,6964.3,50
+P0007,Pro Headphones 7,Home & Kitchen,S0029,974.45,61
+P0008,Pro Lamp 8,Books,S0015,5956.63,131
+P0009,Classic Bottle 9,Fashion,S0016,451.49,138
+P0010,Classic Mixer 10,Beauty,S0024,6965.15,186
+P0011,Premium Watch 11,Fashion,S0002,7222.12,74
+P0012,Pro Bottle 12,Books,S0038,5480.33,218
+P0013,Pro Mixer 13,Grocery,S0034,7732.21,82
+P0014,Eco Cream 14,Accessories,S0017,1015.27,133
+P0015,Eco Watch 15,Beauty,S0021,2590.93,232
+P0016,Everyday Mixer 16,Electronics,S0019,3814.47,134
+P0017,Everyday Cookware 17,Fashion,S0036,524.75,170
+P0018,Smart Bottle 18,Electronics,S0042,4115.71,227
+P0019,Premium T-Shirt 19,Grocery,S0006,2496.14,243
+P0020,Everyday Shoes 20,Accessories,S0023,3624.7,124
+P0021,Smart Kurti 21,Books,S0001,3911.16,104
+P0022,Premium Shoes 22,Fashion,S0025,7931.79,49
+P0023,Classic Headphones 23,Electronics,S0014,2541.52,134
+P0024,Everyday Headphones 24,Accessories,S0019,8058.63,229
+P0025,Smart Shoes 25,Home & Kitchen,S0026,3918.84,121
+P0026,Pro Notebook 26,Electronics,S0018,3050.1,87
+P0027,Classic T-Shirt 27,Fashion,S0022,4596.23,26
+P0028,Everyday Watch 28,Home & Kitchen,S0043,3846.03,97
+P0029,Classic Lamp 29,Sports,S0045,2426.74,59
+P0030,Classic Watch 30,Accessories,S0001,4597.71,244
+P0031,Smart Cream 31,Home & Kitchen,S0021,1492.45,131
+P0032,Pro Shoes 32,Sports,S0047,3263.58,34
+P0033,Pro Mixer 33,Electronics,S0030,5156.24,16
+P0034,Eco Headphones 34,Electronics,S0012,3807.66,212
+P0035,Classic Cream 35,Electronics,S0033,7440.62,232
+P0036,Premium Notebook 36,Accessories,S0008,2420.99,190
+P0037,Classic Mixer 37,Books,S0002,8731.48,30
+P0038,Classic Lamp 38,Grocery,S0035,7093.79,24
+P0039,Smart Backpack 39,Electronics,S0029,8712.2,49
+P0040,Eco Shoes 40,Electronics,S0042,7566.51,187
+P0041,Premium Shoes 41,Grocery,S0019,1406.62,191
+P0042,Smart Mixer 42,Electronics,S0047,4808.17,209
+P0043,Eco Notebook 43,Fashion,S0024,1653.31,24
+P0044,Eco Cream 44,Books,S0041,7390.31,38
+P0045,Eco Headphones 45,Books,S0006,5318.84,225
+P0046,Pro Cream 46,Fashion,S0006,2480.53,232
+P0047,Premium Watch 47,Beauty,S0044,8375.95,181
+P0048,Eco Mixer 48,Sports,S0046,1168.4,26
+P0049,Premium Backpack 49,Beauty,S0052,5139.18,17
+P0050,Everyday Notebook 50,Beauty,S0018,6530.21,13
+P0051,Eco T-Shirt 51,Electronics,S0002,669.81,172
+P0052,Pro Mixer 52,Beauty,S0054,5440.03,211
+P0053,Eco Shoes 53,Grocery,S0034,7369.73,157
+P0054,Classic Mixer 54,Sports,S0014,746.62,65
+P0055,Classic Shoes 55,Accessories,S0043,4682.35,189
+P0056,Everyday Notebook 56,Fashion,S0050,2437.23,14
+P0057,Classic Mixer 57,Electronics,S0016,6015.88,207
+P0058,Pro T-Shirt 58,Books,S0043,1199.29,222
+P0059,Smart Mixer 59,Fashion,S0044,8441.91,179
+P0060,Eco Backpack 60,Books,S0028,8067.35,219
+P0061,Everyday Cream 61,Accessories,S0035,1794.87,146
+P0062,Everyday Kurti 62,Home & Kitchen,S0015,3009.9,117
+P0063,Smart Kurti 63,Books,S0052,5349.57,80
+P0064,Premium T-Shirt 64,Sports,S0055,6503.85,230
+P0065,Pro Watch 65,Fashion,S0054,4066.51,174
+P0066,Smart T-Shirt 66,Accessories,S0041,1532.18,47
+P0067,Pro Lamp 67,Fashion,S0003,1070.74,239
+P0068,Pro Lamp 68,Grocery,S0021,8996.92,14
+P0069,Smart Mixer 69,Sports,S0025,4178.87,146
+P0070,Premium Watch 70,Fashion,S0053,7870.91,47
+P0071,Everyday Headphones 71,Sports,S0031,4418.03,166
+P0072,Classic Headphones 72,Fashion,S0030,8311.87,103
+P0073,Premium Cream 73,Books,S0009,925.67,109
+P0074,Premium Cream 74,Accessories,S0044,1158.07,167
+P0075,Everyday Cookware 75,Accessories,S0019,8376.24,189
+P0076,Classic Lamp 76,Grocery,S0006,8534.31,95
+P0077,Everyday Cookware 77,Beauty,S0055,2934.25,249
+P0078,Everyday Watch 78,Books,S0011,3292.21,124
+P0079,Smart Watch 79,Home & Kitchen,S0001,4153.18,40
+P0080,Classic Cream 80,Accessories,S0005,3832.03,1
+P0081,Eco Headphones 81,Beauty,S0025,1830.9,50
+P0082,Eco Watch 82,Grocery,S0006,8099.62,172
+P0083,Smart Cream 83,Home & Kitchen,S0047,2390.77,134
+P0084,Smart Headphones 84,Sports,S0029,6390.66,84
+P0085,Smart Lamp 85,Fashion,S0018,743.33,120
+P0086,Premium Backpack 86,Sports,S0001,491.95,209
+P0087,Classic T-Shirt 87,Electronics,S0027,5934.51,142
+P0088,Eco Notebook 88,Electronics,S0009,3149.29,14
+P0089,Pro Kurti 89,Home & Kitchen,S0054,5949.82,12
+P0090,Pro Headphones 90,Beauty,S0017,981.09,120
+P0091,Eco Notebook 91,Sports,S0027,8555.18,101
+P0092,Eco Watch 92,Home & Kitchen,S0002,6773.35,212
+P0093,Pro Mixer 93,Electronics,S0008,7903.97,145
+P0094,Premium Shoes 94,Home & Kitchen,S0012,1356.76,189
+P0095,Premium Watch 95,Beauty,S0003,2982.42,146
+P0096,Pro Bottle 96,Books,S0040,3408.85,86
+P0097,Pro Shoes 97,Sports,S0052,4902.98,164
+P0098,Everyday Bottle 98,Fashion,S0055,2776.29,155
+P0099,Classic Shoes 99,Books,S0015,685.58,180
+P0100,Smart Mixer 100,Sports,S0044,3413.57,47
+P0101,Classic Mixer 101,Grocery,S0028,2401.76,160
+P0102,Pro Headphones 102,Books,S0003,3564.4,71
+P0103,Classic T-Shirt 103,Grocery,S0005,1892.09,197
+P0104,Everyday Headphones 104,Fashion,S0031,2466.78,199
+P0105,Pro Kurti 105,Sports,S0024,5697.53,156
+P0106,Premium Cream 106,Electronics,S0001,3584.16,236
+P0107,Everyday Watch 107,Electronics,S0052,3205.64,134
+P0108,Premium Notebook 108,Grocery,S0041,4874.06,6
+P0109,Pro Cookware 109,Beauty,S0028,6979.97,151
+P0110,Everyday Mixer 110,Books,S0055,3501.98,194
+P0111,Pro T-Shirt 111,Books,S0054,5348.55,25
+P0112,Eco Mixer 112,Sports,S0054,8699.89,26
+P0113,Eco Notebook 113,Fashion,S0015,4768.52,68
+P0114,Everyday Cream 114,Fashion,S0049,8200.71,211
+P0115,Eco Shoes 115,Electronics,S0028,7173.0,131
+P0116,Everyday Watch 116,Grocery,S0040,668.66,244
+P0117,Everyday Headphones 117,Fashion,S0048,3946.53,218
+P0118,Premium Mixer 118,Books,S0009,6329.12,138
+P0119,Classic Shoes 119,Beauty,S0025,8881.4,169
+P0120,Classic Cookware 120,Fashion,S0008,4205.63,82
+P0121,Pro Mixer 121,Beauty,S0016,970.15,22
+P0122,Pro Mixer 122,Electronics,S0023,5122.78,99
+P0123,Classic Headphones 123,Fashion,S0048,1269.09,148
+P0124,Eco Cream 124,Fashion,S0048,6799.95,45
+P0125,Classic Mixer 125,Grocery,S0022,4641.94,55
+P0126,Classic Bottle 126,Books,S0019,6551.37,3
+P0127,Smart Headphones 127,Accessories,S0030,7842.85,183
+P0128,Pro Mixer 128,Beauty,S0051,5715.19,224
+P0129,Smart Cream 129,Fashion,S0054,5569.09,206
+P0130,Everyday Mixer 130,Books,S0013,6826.95,94
+P0131,Pro Kurti 131,Accessories,S0011,7604.73,148
+P0132,Eco Cookware 132,Books,S0039,7840.13,240
+P0133,Pro Backpack 133,Electronics,S0017,471.41,147
+P0134,Premium Backpack 134,Home & Kitchen,S0011,5071.28,73
+P0135,Everyday Mixer 135,Accessories,S0002,2062.98,84
+P0136,Classic Headphones 136,Books,S0023,7763.06,181
+P0137,Eco Lamp 137,Accessories,S0022,5887.32,111
+P0138,Smart Lamp 138,Books,S0031,3867.97,209
+P0139,Everyday Backpack 139,Electronics,S0012,1813.72,216
+P0140,Eco Bottle 140,Grocery,S0040,3149.36,8
+P0141,Eco Cream 141,Grocery,S0038,6377.43,180
+P0142,Eco Headphones 142,Sports,S0026,1957.58,92
+P0143,Classic Lamp 143,Accessories,S0010,977.21,129
+P0144,Eco Shoes 144,Fashion,S0028,8008.05,66
+P0145,Classic Mixer 145,Accessories,S0038,6912.26,92
+P0146,Premium Mixer 146,Fashion,S0021,1917.19,82
+P0147,Pro Backpack 147,Accessories,S0015,2735.96,12
+P0148,Premium Lamp 148,Fashion,S0028,8751.82,195
+P0149,Premium Notebook 149,Books,S0020,6416.43,35
+P0150,Everyday Mixer 150,Grocery,S0023,5552.12,93
+P0151,Classic Backpack 151,Electronics,S0020,2871.51,48
+P0152,Pro Headphones 152,Electronics,S0017,2796.26,40
+P0153,Classic Cream 153,Grocery,S0040,498.78,93
+P0154,Pro Bottle 154,Electronics,S0026,6596.06,229
+P0155,Classic Mixer 155,Books,S0026,531.1,236
+P0156,Premium Lamp 156,Accessories,S0036,191.99,95
+P0157,Everyday Backpack 157,Books,S0020,6605.03,126
+P0158,Premium Lamp 158,Beauty,S0006,8546.53,246
+P0159,Classic Kurti 159,Beauty,S0047,6844.05,58
+P0160,Everyday Bottle 160,Sports,S0004,4323.02,236
+P0161,Everyday Notebook 161,Books,S0032,4450.5,26
+P0162,Everyday Notebook 162,Books,S0015,4008.81,56
+P0163,Everyday T-Shirt 163,Fashion,S0012,3022.1,84
+P0164,Eco Watch 164,Sports,S0003,4766.17,9
+P0165,Eco T-Shirt 165,Sports,S0050,3964.69,203
+P0166,Everyday Kurti 166,Sports,S0024,5442.79,213
+P0167,Premium Notebook 167,Electronics,S0019,8097.36,95
+P0168,Premium Bottle 168,Sports,S0041,8954.83,209
+P0169,Pro T-Shirt 169,Sports,S0003,845.88,193
+P0170,Pro Bottle 170,Fashion,S0032,3553.45,200
+P0171,Eco Shoes 171,Grocery,S0028,1748.25,200
+P0172,Classic Bottle 172,Books,S0031,3265.27,143
+P0173,Pro Backpack 173,Beauty,S0007,2693.14,27
+P0174,Pro Watch 174,Sports,S0053,1693.65,230
+P0175,Premium Bottle 175,Books,S0014,6911.07,152
+P0176,Pro Headphones 176,Books,S0038,4541.16,225
+P0177,Premium Headphones 177,Home & Kitchen,S0042,8284.32,239
+P0178,Pro Headphones 178,Accessories,S0019,437.44,46
+P0179,Eco Mixer 179,Accessories,S0008,741.76,100
+P0180,Everyday Headphones 180,Fashion,S0017,3717.97,48
+P0181,Pro Mixer 181,Sports,S0045,859.45,12
+P0182,Pro Cookware 182,Electronics,S0050,2474.16,241
+P0183,Classic Cookware 183,Home & Kitchen,S0052,8875.36,230
+P0184,Classic Lamp 184,Accessories,S0013,1998.29,232
+P0185,Eco Cookware 185,Fashion,S0034,1902.34,220
+P0186,Pro Watch 186,Beauty,S0009,5225.72,162
+P0187,Smart Notebook 187,Fashion,S0040,4556.28,130
+P0188,Premium Cream 188,Sports,S0023,5285.88,247
+P0189,Eco Shoes 189,Beauty,S0040,3483.11,138
+P0190,Premium Notebook 190,Books,S0038,7465.85,160
+P0191,Everyday Kurti 191,Accessories,S0055,1375.44,52
+P0192,Eco Cream 192,Books,S0027,3940.27,186
+P0193,Smart Backpack 193,Sports,S0019,6253.39,204
+P0194,Smart Headphones 194,Electronics,S0029,7832.89,169
+P0195,Classic Backpack 195,Fashion,S0009,3419.71,124
+P0196,Pro Cookware 196,Accessories,S0007,5173.55,49
+P0197,Classic Headphones 197,Grocery,S0029,760.89,8
+P0198,Pro Mixer 198,Sports,S0046,1656.32,156
+P0199,Pro Notebook 199,Beauty,S0030,760.87,170
+P0200,Premium Shoes 200,Fashion,S0044,6590.75,193
+P0201,Classic Mixer 201,Grocery,S0010,2698.33,237
+P0202,Smart Notebook 202,Grocery,S0025,6554.15,124
+P0203,Premium Backpack 203,Fashion,S0034,736.62,207
+P0204,Pro T-Shirt 204,Books,S0020,7782.55,179
+P0205,Smart Cookware 205,Books,S0001,7543.44,69
+P0206,Eco Watch 206,Beauty,S0005,936.02,211
+P0207,Classic Cream 207,Accessories,S0052,359.25,13
+P0208,Pro Notebook 208,Electronics,S0034,647.16,149
+P0209,Eco Headphones 209,Home & Kitchen,S0015,7703.63,235
+P0210,Premium Notebook 210,Electronics,S0015,2226.13,164
+P0211,Classic Headphones 211,Sports,S0003,5001.22,234
+P0212,Eco Watch 212,Sports,S0052,3921.26,14
+P0213,Premium Notebook 213,Accessories,S0006,7189.4,133
+P0214,Smart Cookware 214,Books,S0042,4475.75,195
+P0215,Premium T-Shirt 215,Fashion,S0014,4579.85,160
+P0216,Smart Mixer 216,Beauty,S0019,8902.46,220
+P0217,Eco Cream 217,Electronics,S0016,1477.65,115
+P0218,Smart Watch 218,Sports,S0046,7500.73,170
+P0219,Everyday Notebook 219,Sports,S0002,606.99,104
+P0220,Classic Headphones 220,Grocery,S0020,4376.19,218
+P0221,Eco Lamp 221,Home & Kitchen,S0016,7993.06,29
+P0222,Smart Bottle 222,Home & Kitchen,S0016,6036.14,63
+P0223,Classic Shoes 223,Electronics,S0011,6213.15,24
+P0224,Premium Cream 224,Beauty,S0051,2479.36,175
+P0225,Smart Kurti 225,Beauty,S0021,3853.39,58
+P0226,Eco Backpack 226,Grocery,S0024,3393.24,79
+P0227,Pro T-Shirt 227,Grocery,S0022,4763.77,209
+P0228,Everyday Watch 228,Fashion,S0054,4239.72,90
+P0229,Classic Headphones 229,Home & Kitchen,S0019,3042.05,36
+P0230,Classic T-Shirt 230,Books,S0019,2852.5,5
+P0231,Premium Watch 231,Home & Kitchen,S0019,2369.05,56
+P0232,Classic Shoes 232,Electronics,S0018,3379.67,228
+P0233,Pro Watch 233,Grocery,S0005,1475.98,137
+P0234,Premium Lamp 234,Sports,S0034,7867.12,248
+P0235,Premium Bottle 235,Books,S0002,5477.76,53
+P0236,Smart Shoes 236,Home & Kitchen,S0013,1333.01,87
+P0237,Classic Shoes 237,Grocery,S0012,6289.66,40
+P0238,Premium Cream 238,Electronics,S0017,7650.85,99
+P0239,Premium Cream 239,Beauty,S0042,2251.19,140
+P0240,Classic Shoes 240,Grocery,S0033,1481.82,202
+P0241,Pro Lamp 241,Accessories,S0055,225.26,92
+P0242,Pro T-Shirt 242,Home & Kitchen,S0020,567.17,192
+P0243,Premium Mixer 243,Sports,S0052,6894.92,156
+P0244,Premium Kurti 244,Fashion,S0003,8885.6,72
+P0245,Everyday Bottle 245,Electronics,S0028,546.19,228
+P0246,Premium T-Shirt 246,Home & Kitchen,S0044,6769.43,108
+P0247,Smart Lamp 247,Accessories,S0030,784.98,37
+P0248,Eco T-Shirt 248,Sports,S0052,5389.38,240
+P0249,Premium Notebook 249,Beauty,S0018,6840.27,228
+P0250,Premium T-Shirt 250,Home & Kitchen,S0002,3327.96,12
+P0251,Classic Lamp 251,Fashion,S0043,245.77,225
+P0252,Classic Backpack 252,Home & Kitchen,S0004,5416.43,236
+P0253,Premium Mixer 253,Fashion,S0043,8921.51,207
+P0254,Everyday Shoes 254,Fashion,S0041,2428.91,63
+P0255,Smart Mixer 255,Sports,S0047,1826.0,157
+P0256,Premium Bottle 256,Fashion,S0027,1245.74,134
+P0257,Eco Mixer 257,Electronics,S0050,5063.01,155
+P0258,Everyday Shoes 258,Books,S0010,5427.54,154
+P0259,Smart Headphones 259,Home & Kitchen,S0024,7160.6,159
+P0260,Smart Shoes 260,Beauty,S0007,6813.7,128
